@@ -157,8 +157,22 @@ profundidade e luzes: estude o comportamento dele como referência, sem copiar c
   Ctrl+Y); F1 = Classic Tween; Enter na timeline dá play; clique num quadro abre o painel Object;
   Info fora dos workspaces; Edit Symbol entra no lugar; Edit Ease dentro do Properties
   (`ease_editor_contents`); o deformador do pai entorta o filho (`flare-eval` `bend_by_followed`).
+  No mesmo lote, a pedido dele: Bend Line liso (alças das curvas pela derivada do deformador,
+  `Mapper::handle`; tangente e curvatura analíticas; o lado de dentro de uma dobra apertada é
+  segurado pela curva mais fechada perto, `bend.rs` `sharpest`/`inside_of_bend`); caixa de seleção
+  em volta do desenho dobrado (`common/bent_bounds.rs`); alças nos pontos da grade do Asset Warp
+  (`GridHandles`, patch de Bézier em `grid.rs`, `deformer/grid_handles.rs`); clique no quadradinho
+  de cor da camada = camada em contorno (`outlined_layers`, `DrawnShape::layer`,
+  `flare_render::outline_layers`; Shift+clique troca a cor); Merge Drawing por padrão
+  (`drawing_mode_kept` nas preferências), caixa ou laço cortando o desenho solto
+  (`lasso::split_merged`) e Modify > Shape > Smooth (`flare_tools::smooth`).
   Falta: Edit Symbol no lugar ainda ignora espelho, rotação e escala desigual (`in_place.rs`
-  `placement` só guarda posição e escala uniforme).
+  `placement` só guarda posição e escala uniforme); o contorno por camada vale só para camadas
+  da cena; uma dobra muito apertada deixa uma "fechadura" lisa por dentro.
+- Próxima lista (anotada em `/mnt/project-files/proximo-lote/pendencias.md` do projeto): uma
+  biblioteca só com filtro mídia/símbolo; áudio dentro de gráfico e tocando no play e no vídeo,
+  com liga/desliga por instância; som tocando do ponto certo quando o play começa no meio;
+  selecionar e apagar várias camadas.
 - Ideias oferecidas e ainda não pedidas: giro horário/anti-horário no classic tween e ease com
   vários pontos.
 - Detalhes que custaram tempo nesses lotes:

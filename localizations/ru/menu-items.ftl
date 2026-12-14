@@ -161,6 +161,7 @@ menu-item-increment-instances = Увеличить экземпляры
 menu-item-add-instance-to-symbol = Добавить экземпляр в символ
 menu-item-bake-transform = Внедрить преобразование
 menu-item-remove-transform = Удалить преобразование
+menu-item-smooth-shape = Сгладить
 menu-item-workspace-essentials = Основные
 menu-item-workspace-animator = Аниматор
 menu-item-workspace-designer = Дизайнер

@@ -66,6 +66,7 @@ mod mannequin;
 mod mannequin_model;
 mod mannequin_reference;
 mod media_import;
+mod merged_select;
 mod motion_tween;
 mod open_any;
 mod outlines;

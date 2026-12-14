@@ -91,6 +91,7 @@ msg-select-shape-for-symbol = 请选择要转换为元件的形状
 msg-select-shapes-to-group = 请选择两个或更多形状进行组合
 msg-select-to-break-apart = 请选择要分离的元件实例或文本
 msg-nothing-transformed = 没有可变形的内容（运动补间中的实例不能倾斜或翻转）
+msg-nothing-to-smooth = 请选择要平滑的图形。
 msg-paint-inside-symbol = 它在组或元件内部：用选择工具双击它进入编辑，然后再上色
 msg-brush-stroke = 画笔笔触
 msg-erase = 擦除

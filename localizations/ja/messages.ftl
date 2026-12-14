@@ -91,6 +91,7 @@ msg-select-shape-for-symbol = シンボルに変換するシェイプを選択�
 msg-select-shapes-to-group = グループ化するシェイプを 2 つ以上選択してください
 msg-select-to-break-apart = 分割するシンボルのインスタンスまたはテキストを選択してください
 msg-nothing-transformed = 何も変形できませんでした (モーショントゥイーン内のインスタンスは傾斜や反転ができません)
+msg-nothing-to-smooth = スムーズにする図形を選択してください。
 msg-paint-inside-symbol = グループまたはシンボルの中にあります。選択ツールでダブルクリックして編集してから塗ってください
 msg-brush-stroke = ブラシストローク
 msg-erase = 消去

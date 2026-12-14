@@ -148,6 +148,7 @@ mod stroke_style;
 mod studio_feedback;
 mod studio_feedback_2;
 mod studio_feedback_3;
+mod studio_feedback_3b;
 mod swatches;
 mod symbol_dialog;
 mod tab_strip;

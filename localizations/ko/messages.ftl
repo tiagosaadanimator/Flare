@@ -91,6 +91,7 @@ msg-select-shape-for-symbol = 심볼로 변환할 모양을 선택하세요
 msg-select-shapes-to-group = 그룹으로 묶을 모양을 두 개 이상 선택하세요
 msg-select-to-break-apart = 분리할 심볼 인스턴스나 텍스트를 선택하세요
 msg-nothing-transformed = 변형할 수 있는 것이 없습니다(모션 트윈의 인스턴스는 기울이거나 대칭 이동할 수 없습니다)
+msg-nothing-to-smooth = 매끄럽게 할 그림을 선택하세요.
 msg-paint-inside-symbol = 그룹이나 심볼 안에 있습니다. 선택 도구로 두 번 클릭하여 편집한 다음 칠하세요
 msg-brush-stroke = 브러시 획
 msg-erase = 지우기

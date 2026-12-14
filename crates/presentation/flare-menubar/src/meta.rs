@@ -165,6 +165,7 @@ impl MenuAction {
             Self::AddInstanceToSymbol => "duplicate",
             Self::IncrementInstances => "frame-insert",
             Self::BakeTransform | Self::RemoveTransform => "tool-transform",
+            Self::SmoothShape => "stroke-smooth",
             Self::WorkspaceEssentials
             | Self::WorkspaceAnimator
             | Self::WorkspaceDesigner

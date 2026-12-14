@@ -9,6 +9,7 @@ All notable changes are listed here. The format follows
 The first release of the Rust rewrite. An early alpha: see docs/releases/v0.1.0.md for what it does not do yet.
 
 ### Changed
+- Merge Drawing is the default, as in Animate: Object Drawing starts off (J switches it), and a preferences file saved by an older version starts in Merge Drawing once.
 - The Paint Bucket closes no gaps by default (Don't Close Gaps); a gap size is still chosen in its options.
 - New Layer puts the layer just above the active one, as Animate does, instead of under it.
 - F1 is Create Classic Tween and Ctrl+Shift+Z is Modify > Transform > Remove Transform, as in Animate; Redo stays on Ctrl+Y. A shortcut set that puts Redo on Ctrl+Shift+Z (Harmony, FlipaClip) takes the key from Remove Transform.
@@ -25,6 +26,7 @@ The first release of the Rust rewrite. An early alpha: see docs/releases/v0.1.0.
 - A more compact interface in every panel: smaller text (12 pt), tighter rows and spacing, thinner corners, smaller tool, bar and rail icons and a lower top bar and tab bar, so panels show more and look lighter. It is drawn at 100% by default; a preferences file still on the old default of 115% is read as 100%, while a size chosen by hand is kept. The tool strip no longer shows a dim button for Asset Warp, which does not exist yet.
 
 ### Fixed
+- Bend Line bends outlines smoothly: no more saw-toothed edges, and the inside of a tight bend folds in without holes or spikes. A selection box goes around a bent drawing instead of where it was before the bend.
 - Shift+F6 clears every selected keyframe and Shift+F5 removes every selected frame, on every selected layer, as one undo step; before, only the frame at the playhead. `flare frame clear-keyframe --to` and the MCP `clear_keyframe` with `to` clear a range too.
 - Keyframes selected on several layers move together when dragged.
 - A layer that follows another (layer parenting) is bent by that layer's Asset Warp or Bend Line, as the parent's artwork is.
@@ -52,6 +54,10 @@ The first release of the Rust rewrite. An early alpha: see docs/releases/v0.1.0.
 - Playing or rendering an imported `.fla` no longer fails with "cannot be tweened: its matrix has shear or reflection": motion tweens interpolate any 2D matrix (rotation, skew, signed scales, translation), and a tween that cannot be computed holds its keyframe and records a warning instead of blanking the frame.
 
 ### Added
+- Asset Warp grid points have handles, as Bend Line points do: select a point and drag its left, right, up or down handle to curve the grid's lines through it (the opposite one turns to stay in line); "Smooth from its neighbours" gives the point back its automatic handles. `flare deform handle --side left|right|up|down` and the MCP `deform` handle action do the same.
+- A click on a layer's color square in the timeline shows that layer as outlines in its color, as in Animate (the square turns hollow); Shift+click picks the next color.
+- A marquee or lasso across merged drawing selects the part inside it, cutting the drawing along its edge, as Animate does with shapes that are not drawing objects.
+- Modify > Shape > Smooth softens the selected shapes' outlines into curves, a little more each time.
 - Asset Warp and Bend Line have ready-made poses in the tool's options while a deformer is being edited: Squash, Stretch, Lean left, Lean right, Bulge and Pinch for a grid, and Straight, C, Reversed C, S and Z for a bend line. Each poses it from its rest pose, so it tweens with its other keyframes.
 - A bend line's points can be Auto (smooth on their own, as before), Corner, Smooth or Cusp: click a point, pick its kind in the tool's options, and drag its handles on the stage (a smooth point's two stay opposite). Projects keep the kinds and handles, and tweens go between them.
 - Dragging over the timeline's rows from a held frame or an empty cell selects frames across several layers; Insert Frame, Insert Keyframe, Insert Blank Keyframe, Clear Keyframe and Remove Frame then act on every one of those layers, as one undo step. A keyframe (or a clip) is still dragged by itself.

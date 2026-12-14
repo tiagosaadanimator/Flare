@@ -161,6 +161,7 @@ menu-item-increment-instances = Incrémenter les occurrences
 menu-item-add-instance-to-symbol = Ajouter une occurrence au symbole
 menu-item-bake-transform = Appliquer la transformation
 menu-item-remove-transform = Supprimer la transformation
+menu-item-smooth-shape = Lisser
 menu-item-workspace-essentials = Les essentiels
 menu-item-workspace-animator = Animateur
 menu-item-workspace-designer = Concepteur

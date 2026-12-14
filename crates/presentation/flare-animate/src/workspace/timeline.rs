@@ -454,8 +454,12 @@ impl Workspace {
             self.toggle_layer_visible(id);
         } else if response.clicked() && lock {
             self.toggle_layer_locked(id);
-        } else if response.clicked() && outline {
+        } else if response.clicked() && outline && response.ctx.input(|i| i.modifiers.shift) {
+            // Shift on the color square picks the next color; a plain click shows the layer as
+            // outlines, as in Animate.
             self.cycle_layer_outline(id);
+        } else if response.clicked() && outline {
+            self.toggle_layer_outlined(id);
         } else {
             self.select_layer(id);
         }

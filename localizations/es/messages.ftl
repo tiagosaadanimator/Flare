@@ -95,6 +95,7 @@ msg-select-shape-for-symbol = Selecciona una forma para convertirla en símbolo
 msg-select-shapes-to-group = Selecciona dos o más formas para agruparlas
 msg-select-to-break-apart = Selecciona una instancia de símbolo o un texto para separarlo
 msg-nothing-transformed = No se pudo transformar nada (una instancia en una interpolación de movimiento no se puede sesgar ni reflejar)
+msg-nothing-to-smooth = Selecciona un dibujo para suavizar.
 msg-paint-inside-symbol = Eso está dentro de un grupo o símbolo: haz doble clic en él con la herramienta Selección para editarlo y luego píntalo
 msg-brush-stroke = Trazo de pincel
 msg-erase = Borrar

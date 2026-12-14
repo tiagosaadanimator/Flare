@@ -161,6 +161,7 @@ menu-item-increment-instances = Incrementa le occorrenze
 menu-item-add-instance-to-symbol = Aggiungi occorrenza al simbolo
 menu-item-bake-transform = Applica la trasformazione
 menu-item-remove-transform = Rimuovi trasformazione
+menu-item-smooth-shape = Smussa
 menu-item-workspace-essentials = Essenziali
 menu-item-workspace-animator = Animatore
 menu-item-workspace-designer = Designer

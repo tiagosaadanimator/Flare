@@ -202,6 +202,8 @@ pub enum MenuAction {
     BakeTransform,
     /// Modify > Transform > Remove Transform: an instance back to its own size, unrotated.
     RemoveTransform,
+    /// Modify > Shape > Smooth: the selected drawing softened into curves.
+    SmoothShape,
     /// Window > Workspaces: switch to a built-in workspace (Animate's names).
     WorkspaceEssentials,
     WorkspaceAnimator,
@@ -236,7 +238,7 @@ pub enum MenuAction {
 }
 
 impl MenuAction {
-    pub const ALL: [MenuAction; 170] = [
+    pub const ALL: [MenuAction; 171] = [
         Self::Open,
         Self::New,
         Self::Close,
@@ -388,6 +390,7 @@ impl MenuAction {
         Self::AddInstanceToSymbol,
         Self::BakeTransform,
         Self::RemoveTransform,
+        Self::SmoothShape,
         Self::WorkspaceEssentials,
         Self::WorkspaceAnimator,
         Self::WorkspaceDesigner,

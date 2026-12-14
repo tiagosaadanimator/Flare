@@ -161,6 +161,7 @@ menu-item-increment-instances = 递增实例
 menu-item-add-instance-to-symbol = 将实例添加到元件
 menu-item-bake-transform = 烘焙变形
 menu-item-remove-transform = 删除变形
+menu-item-smooth-shape = 平滑
 menu-item-workspace-essentials = 基本功能
 menu-item-workspace-animator = 动画
 menu-item-workspace-designer = 设计人员
