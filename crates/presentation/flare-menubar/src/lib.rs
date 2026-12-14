@@ -200,6 +200,8 @@ pub enum MenuAction {
     IncrementInstances,
     AddInstanceToSymbol,
     BakeTransform,
+    /// Modify > Transform > Remove Transform: an instance back to its own size, unrotated.
+    RemoveTransform,
     /// Window > Workspaces: switch to a built-in workspace (Animate's names).
     WorkspaceEssentials,
     WorkspaceAnimator,
@@ -234,7 +236,7 @@ pub enum MenuAction {
 }
 
 impl MenuAction {
-    pub const ALL: [MenuAction; 169] = [
+    pub const ALL: [MenuAction; 170] = [
         Self::Open,
         Self::New,
         Self::Close,
@@ -385,6 +387,7 @@ impl MenuAction {
         Self::IncrementInstances,
         Self::AddInstanceToSymbol,
         Self::BakeTransform,
+        Self::RemoveTransform,
         Self::WorkspaceEssentials,
         Self::WorkspaceAnimator,
         Self::WorkspaceDesigner,

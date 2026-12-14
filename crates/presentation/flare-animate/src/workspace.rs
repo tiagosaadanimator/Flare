@@ -81,6 +81,7 @@ mod props_types;
 mod publish_settings;
 mod publish_window;
 mod rail;
+mod remove_transform;
 mod render;
 mod scene_name;
 mod selection;

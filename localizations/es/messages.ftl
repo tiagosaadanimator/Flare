@@ -31,6 +31,7 @@ msg-play-once = Reproducir una vez
 msg-play-single = Fotograma único
 msg-play-loop-reverse = Repetir al revés
 msg-play-once-reverse = Reproducir una vez al revés
+msg-play-reverse = Al revés
 msg-wait-for-file-work = Espera a que termine el trabajo con archivos antes de cambiar de documento
 msg-leave-symbol-fps = Sal de la edición del símbolo para cambiar la velocidad de fotogramas
 msg-fps-range = La velocidad de fotogramas debe estar entre 0,01 y 240 fps

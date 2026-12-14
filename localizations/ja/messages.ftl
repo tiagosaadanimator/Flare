@@ -27,6 +27,7 @@ msg-play-once = 1 回再生
 msg-play-single = シングルフレーム
 msg-play-loop-reverse = 逆方向にループ
 msg-play-once-reverse = 逆方向に 1 回再生
+msg-play-reverse = 逆再生
 msg-wait-for-file-work = ドキュメントを切り替える前に、実行中のファイル処理が終わるまで待ってください
 msg-leave-symbol-fps = フレームレートを変更するには、シンボルの編集を終了してください
 msg-fps-range = フレームレートは 0.01 から 240 fps の間で指定してください

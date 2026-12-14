@@ -31,6 +31,7 @@ msg-play-once = Einmal abspielen
 msg-play-single = Einzelbild
 msg-play-loop-reverse = Schleife rückwärts
 msg-play-once-reverse = Einmal rückwärts abspielen
+msg-play-reverse = Rückwärts
 msg-wait-for-file-work = Warten Sie, bis die laufende Dateiarbeit beendet ist, bevor Sie das Dokument wechseln
 msg-leave-symbol-fps = Beenden Sie die Symbolbearbeitung, um die Bildrate zu ändern
 msg-fps-range = Die Bildrate muss zwischen 0,01 und 240 fps liegen

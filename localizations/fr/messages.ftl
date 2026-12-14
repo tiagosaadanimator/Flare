@@ -31,6 +31,7 @@ msg-play-once = Lire une fois
 msg-play-single = Image unique
 msg-play-loop-reverse = Boucle inversée
 msg-play-once-reverse = Lire une fois en sens inverse
+msg-play-reverse = À l’envers
 msg-wait-for-file-work = Attendez la fin du travail sur les fichiers avant de changer de document
 msg-leave-symbol-fps = Quittez la modification du symbole pour changer la cadence
 msg-fps-range = La cadence doit être comprise entre 0,01 et 240 fps

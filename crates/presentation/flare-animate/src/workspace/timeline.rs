@@ -363,8 +363,7 @@ impl Workspace {
                 self.label_click(response, l, p, id, picked_row.map_or(0, |(_, d)| d));
                 // A click on a frame selects what that layer shows there, on the stage.
                 if response.clicked() && in_track && !extend {
-                    self.select_frame_contents(id, f);
-                    self.show_props_context(PropsContext::Frame);
+                    self.click_frame(id, f);
                 }
             }
         }

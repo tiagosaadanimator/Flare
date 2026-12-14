@@ -160,6 +160,7 @@ menu-item-test-movie = Film testen
 menu-item-increment-instances = Instanzen inkrementieren
 menu-item-add-instance-to-symbol = Instanz zu Symbol hinzufügen
 menu-item-bake-transform = Transformation einbacken
+menu-item-remove-transform = Transformation entfernen
 menu-item-workspace-essentials = Grundlagen
 menu-item-workspace-animator = Animator
 menu-item-workspace-designer = Designer

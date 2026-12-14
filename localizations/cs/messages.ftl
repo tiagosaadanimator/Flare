@@ -32,6 +32,7 @@ msg-play-once = Přehrát jednou
 msg-play-single = Jeden snímek
 msg-play-loop-reverse = Smyčka pozpátku
 msg-play-once-reverse = Přehrát jednou pozpátku
+msg-play-reverse = Pozpátku
 msg-wait-for-file-work = Před přepnutím dokumentů počkejte na probíhající práci se souborem
 msg-leave-symbol-fps = Pro změnu snímkové frekvence ukončete úpravy symbolu
 msg-fps-range = Snímková frekvence musí být mezi 0,01 a 240 fps

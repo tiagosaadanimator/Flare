@@ -31,6 +31,7 @@ msg-play-once = Play Once
 msg-play-single = Single Frame
 msg-play-loop-reverse = Loop Reverse
 msg-play-once-reverse = Play Once Reverse
+msg-play-reverse = Reverse
 msg-wait-for-file-work = Wait for the file work in progress before switching documents
 msg-leave-symbol-fps = Leave symbol editing to change the frame rate
 msg-fps-range = The frame rate must be between 0.01 and 240 fps

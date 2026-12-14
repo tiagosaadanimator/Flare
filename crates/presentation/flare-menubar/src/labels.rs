@@ -327,6 +327,7 @@ impl MenuAction {
             Self::IncrementInstances => "menu-item-increment-instances",
             Self::AddInstanceToSymbol => "menu-item-add-instance-to-symbol",
             Self::BakeTransform => "menu-item-bake-transform",
+            Self::RemoveTransform => "menu-item-remove-transform",
             Self::WorkspaceEssentials => "menu-item-workspace-essentials",
             Self::WorkspaceAnimator => "menu-item-workspace-animator",
             Self::WorkspaceDesigner => "menu-item-workspace-designer",

@@ -177,6 +177,10 @@ fn walk<'a>(
             },
             out,
         )?;
+        // A layer that follows another is bent by that one's deformers, as its artwork is.
+        if layer.link().is_some() {
+            deform::bend_by_followed(out, (shapes, bitmaps), layers, index, frame, parent);
+        }
         // A transparent layer (or folder) fades all it drew, symbols inside it too.
         let alpha = view_alpha_of(layers, index);
         if alpha < 1.0 {

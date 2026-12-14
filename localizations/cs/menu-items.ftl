@@ -160,6 +160,7 @@ menu-item-test-movie = Testovací film
 menu-item-increment-instances = Zvýšit instance
 menu-item-add-instance-to-symbol = Přidat instanci do symbolu
 menu-item-bake-transform = Vpálit transformaci
+menu-item-remove-transform = Odstranit transformaci
 menu-item-workspace-essentials = Základy
 menu-item-workspace-animator = Animátor
 menu-item-workspace-designer = Návrhář
