@@ -148,5 +148,3 @@ fn the_inside_of_a_tight_bend_meets_in_a_crease() {
     );
     assert!(left.distance(right) > 2.0, "{left:?} and {right:?}");
 }
-
-
