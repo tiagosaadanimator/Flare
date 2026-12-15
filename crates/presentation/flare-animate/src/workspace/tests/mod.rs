@@ -55,6 +55,7 @@ mod game_editor;
 mod game_panel;
 mod graphic_playback;
 mod hand_pan;
+mod space_hand;
 mod held_move;
 mod home;
 mod home_extra;
