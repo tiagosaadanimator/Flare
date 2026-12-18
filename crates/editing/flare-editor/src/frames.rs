@@ -110,8 +110,7 @@ impl FrameClip {
         &self.cues
     }
 
-    /// The clip with each picture `same` names drawn from another copy (the one a document it is
-    /// pasted into already has; see [`crate::carry`]).
+    /// The clip with each picture `same` names drawn from its other copy ([`crate::carry`]).
     pub fn rebound(
         &self,
         same: &std::collections::HashMap<flare_core::BitmapId, flare_core::BitmapId>,
