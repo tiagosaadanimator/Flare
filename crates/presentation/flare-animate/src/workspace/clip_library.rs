@@ -47,6 +47,18 @@ pub(super) struct Pasting {
 }
 
 impl Workspace {
+    /// Whether Edit > Copy, Cut or Paste can act. They act as their keys do: on the frames after
+    /// a click in the timeline, else on the stage.
+    pub(super) fn clip_key_enabled(&self, action: flare_menubar::MenuAction) -> bool {
+        let frames = self.frame_focus.on_frames;
+        match action {
+            flare_menubar::MenuAction::Paste => {
+                !self.clipboard.is_empty() || (frames && self.frame_clipboard.is_some())
+            }
+            _ => self.has_selection() || (frames && self.active_layer_id().is_some()),
+        }
+    }
+
     /// The stage's clipboard, ready to paste here: what the document it was copied from must
     /// lend this one, and the items as they are to be pasted. `Err` with the reason when what
     /// they need cannot be brought.
