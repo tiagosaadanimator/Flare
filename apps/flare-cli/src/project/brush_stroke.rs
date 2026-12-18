@@ -165,8 +165,10 @@ pub fn brush_strokes(args: &BrushArgs) -> Result<Value> {
                 kind: kind.clone(),
                 points: args
                     .guide_point
-                    .chunks_exact(2)
-                    .map(|p| (p[0], p[1]))
+                    .as_chunks::<2>()
+                    .0
+                    .iter()
+                    .map(|&[x, y]| (x, y))
                     .collect(),
                 angle: args.guide_angle,
                 ratio: args.guide_ratio,
